@@ -1,7 +1,10 @@
 Saibaba Vinayakaya Namaha! Saraswati devi
 
-### Tools
-
 #### Dialyzer
 
 http://erlang.org/doc/man/dialyzer.html
+
+
+#### Observer
+
+http://erlang.org/doc/man/observer.html
