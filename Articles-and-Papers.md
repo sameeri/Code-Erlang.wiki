@@ -10,3 +10,5 @@ Saibaba Vinayakaya namaha! Saraswati devi
 [Why I program in Erlang?](http://www.evanmiller.org/why-i-program-in-erlang.html)
 
 [The Zen of Erlang](http://ferd.ca/the-zen-of-erlang.html)
+
+[Why Erlang?](https://beebole.com/blog/why-erlang/)
