@@ -20,3 +20,5 @@ Saibaba Vinayakaya namaha! Saraswati devi
 [Why Erlang for Facebook Chat?](https://www.quora.com/Why-was-Erlang-chosen-for-use-in-Facebook-chat)
 
 [The Whatsapp Architecture Facebook bought for 19 billion $](http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html)
+
+[Erlang - What is it good for and not good for?](https://kkovacs.eu/erlang)
