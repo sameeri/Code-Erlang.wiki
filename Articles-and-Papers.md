@@ -12,3 +12,11 @@ Saibaba Vinayakaya namaha! Saraswati devi
 [The Zen of Erlang](http://ferd.ca/the-zen-of-erlang.html)
 
 [Why Erlang?](https://beebole.com/blog/why-erlang/)
+
+[Why Erlang matters?](https://sameroom.io/blog/why-erlang-matters/)
+
+[Why Erlang/OTP for RabbitMQ?](http://www.rabbitmq.com/resources/erlang-exchange-talk-final/ex.html)
+
+[Why Erlang for Facebook Chat?](https://www.quora.com/Why-was-Erlang-chosen-for-use-in-Facebook-chat)
+
+[The Whatsapp Architecture Facebook bought for 19 billion $](http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html)
