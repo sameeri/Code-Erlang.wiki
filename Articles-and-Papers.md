@@ -22,3 +22,6 @@ Saibaba Vinayakaya namaha! Saraswati devi
 [The Whatsapp Architecture Facebook bought for 19 billion $](http://highscalability.com/blog/2014/2/26/the-whatsapp-architecture-facebook-bought-for-19-billion.html)
 
 [Erlang - What is it good for and not good for?](https://kkovacs.eu/erlang)
+
+[A Peek inside the Erlang Compiler](http://prog21.dadgum.com/127.html)
+
