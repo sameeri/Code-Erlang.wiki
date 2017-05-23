@@ -7,3 +7,4 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 
 [The BEAM Book](https://happi.github.io/theBeamBook/)
 
+[BEAM Wisdoms](http://beam-wisdoms.clau.se/en/latest/)
