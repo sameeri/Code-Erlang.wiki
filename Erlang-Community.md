@@ -1,5 +1,7 @@
 Saibaba Vinayakaya Namaha! Saraswati devi
 
+[Erlang User Conferences](http://erlang.org/euc/)
+
 [Joe Armstrong's blog](http://joearms.github.io/)
 
 [Spawned Shelter](http://spawnedshelter.com/)
